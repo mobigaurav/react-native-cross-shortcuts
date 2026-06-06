@@ -1,0 +1,62 @@
+{
+  "name": "react-native-cross-shortcuts",
+  "version": "0.1.1",
+  "description": "One config, all platforms. Generate iOS App Intents + Siri Shortcuts, Android App Shortcuts + Google Assistant App Actions for any React Native app.",
+  "license": "MIT",
+  "author": "Vedic AI contributors",
+  "keywords": [
+    "react-native",
+    "ios",
+    "android",
+    "siri",
+    "siri-shortcuts",
+    "app-intents",
+    "google-assistant",
+    "app-actions",
+    "deep-linking",
+    "spotlight"
+  ],
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "cross-shortcuts": "dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "templates",
+    "scripts",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "watch": "tsc -p tsconfig.json --watch",
+    "prepack": "npm run build"
+  },
+  "dependencies": {},
+  "peerDependencies": {
+    "react-native": ">=0.70.0"
+  },
+  "peerDependenciesMeta": {
+    "react-native": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "typescript": "^5.3.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mobigaurav/react-native-cross-shortcuts.git"
+  },
+  "bugs": {
+    "url": "https://github.com/mobigaurav/react-native-cross-shortcuts/issues"
+  },
+  "homepage": "https://github.com/mobigaurav/react-native-cross-shortcuts#readme",
+  "publishConfig": {
+    "access": "public"
+  }
+}
